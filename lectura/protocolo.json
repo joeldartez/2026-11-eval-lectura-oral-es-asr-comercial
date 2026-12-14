@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "e": {
+    "model_id": "scribe_v2",
+    "language_code": "es",
+    "diarize": true,
+    "timestamps_granularity": "word",
+    "no_verbatim": false,
+    "tag_audio_events": true
+  },
+  "a": {
+    "speech_models": ["universal-2"],
+    "language_code": "es",
+    "speaker_labels": true,
+    "format_text": false,
+    "punctuate": true
+  },
+  "juez": {
+    "modelo": "gpt-6.1-terra",
+    "filtro": "low",
+    "lectura": "medium"
+  }
+}
